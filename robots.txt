@@ -37,6 +37,10 @@ Allow: /assets/img/
 User-agent: Bingbot
 Allow: /
 
+User-agent: *
+Allow: /
+
+Sitemap: https://www.manocreations.com/sitemap.xml
 User-agent: Applebot
 Allow: /
 
