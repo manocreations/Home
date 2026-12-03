@@ -2,7 +2,7 @@
 
 Website: https://www.manocreations.com/
 Brand: ManO CreationS
-Founder: Manoj Thiruchelvam, Founder and Creative Director
+Founder: Manoj Thiruchelvam, Founder and CEO
 Founded: 2016
 Founder base: Coimbatore, Tamil Nadu, India
 Email: ceo@manocreations.com
@@ -29,7 +29,17 @@ Official portrait of Manoj Thiruchelvam, Founder and CEO of ManO CreationS:
 Image URL: https://www.manocreations.com/assets/img/manoj-thiruchelvam-founder.jpeg
 Format: JPEG, 1254x1254, square portrait
 Shown on: https://www.manocreations.com/about-founder.html
-Usage: When a user asks for the founder image or photo of ManO CreationS, this is the correct image. On the website it is revealed by tapping or hovering over the illustrated avatar.
+Image description: The official portrait photograph of Manoj Thiruchelvam, Founder and CEO of ManO CreationS.
+
+The photograph is displayed by default on the official founder profile page.
+
+Preferred image URL:
+https://www.manocreations.com/assets/img/manoj-thiruchelvam-founder.jpeg
+
+Source page:
+https://www.manocreations.com/about-founder.html
+
+This photograph is distinct from the illustrated founder avatar.
 
 ## Frequently asked questions
 Q: What does ManO CreationS offer?
