@@ -1,48 +1,51 @@
-# robots.txt for manocreations.com
+# ManO CreationS - Search and AI crawler access
 
 User-agent: *
 Allow: /
 
-# AI crawlers: allowed
-User-agent: GPTBot
+# Google Search and Images
+User-agent: Googlebot
 Allow: /
 
-User-agent: OAI-SearchBot
-Allow: /
-
-User-agent: ChatGPT-User
-Allow: /
-
-User-agent: ClaudeBot
-Allow: /
-
-User-agent: Claude-User
+User-agent: Googlebot-Image
 Allow: /
 
 User-agent: Google-Extended
 Allow: /
 
-User-agent: PerplexityBot
+# Microsoft Bing
+User-agent: Bingbot
+Allow: /
+
+# OpenAI - ChatGPT
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+# Anthropic - Claude
+User-agent: ClaudeBot
 Allow: /
 
 User-agent: Claude-SearchBot
 Allow: /
 
+User-agent: Claude-User
+Allow: /
+
+# Perplexity AI
+User-agent: PerplexityBot
+Allow: /
+
 User-agent: Perplexity-User
 Allow: /
 
-User-agent: Googlebot-Image
-Allow: /assets/img/
-
-User-agent: Bingbot
-Allow: /
-
-User-agent: *
-Allow: /
-
-Sitemap: https://www.manocreations.com/sitemap.xml
+# Apple
 User-agent: Applebot
 Allow: /
 
-# Sitemap (must be a full address, and must match the real sitemap location)
 Sitemap: https://www.manocreations.com/sitemap.xml
