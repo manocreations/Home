@@ -136,3 +136,8 @@ a:focus-visible,button:focus-visible{outline-color:var(--gold)}
     transform: translateY(-50%);
   }
 }
+
+/* LinkedIn profile link in the founder block. */
+.linkedin-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;margin:6px 0 4px;border:1px solid var(--gold);border-radius:999px;padding:8px 18px;color:var(--gold);font-size:14px;font-weight:700;text-decoration:none;transition:background .2s ease,color .2s ease}
+.linkedin-btn:hover{background:var(--gold);color:var(--night-deep)}
+.linkedin-icon{flex-shrink:0}
