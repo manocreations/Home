@@ -43,7 +43,6 @@
   <nav class="header-nav">
     <div class="nav-link active" onclick="setNav(this); scrollToSection('products')">All Products</div>
     <div class="nav-link" onclick="setNav(this); filterCategory('furniture'); scrollToSection('products')">Furniture</div>
-    <div class="nav-link" onclick="setNav(this); filterCategory('gift'); scrollToSection('products')">Gift Items</div>
     <div class="nav-link" onclick="setNav(this); filterCategory('steel'); scrollToSection('products')">Steel Works</div>
     <div class="nav-link" onclick="setNav(this); scrollToSection('about')">About Us</div>
     <div class="nav-link" onclick="setNav(this); scrollToSection('contact')">Contact</div>
@@ -92,7 +91,6 @@
   <div class="filter-tabs">
     <button class="filter-tab active" id="tab-all" onclick="filterCategory('all'); setFilterTab('all')">All</button>
     <button class="filter-tab" id="tab-furniture" onclick="filterCategory('furniture'); setFilterTab('furniture')">Furniture</button>
-    <button class="filter-tab" id="tab-gift" onclick="filterCategory('gift'); setFilterTab('gift')">Gift Items</button>
     <button class="filter-tab" id="tab-steel" onclick="filterCategory('steel'); setFilterTab('steel')">Steel Works</button>
   </div>
 
@@ -129,24 +127,6 @@
             <div class="price-label">Factory price · incl. delivery</div>
           </div>
           <button class="btn-buy" onclick="callUs()">Buy Now</button>
-        </div>
-      </div>
-    </div>
-
-    <div class="card" data-cat="gift">
-      <div class="img-box">
-        <img src="https://i.ibb.co/HLSFb2rP/1.jpg" onclick="openImg(this.src)" alt="Love Permit Card">
-        <div class="badge-new">Gift</div>
-      </div>
-      <div class="card-body">
-        <h4>Love Permit Card</h4>
-        <p>Premium PVC novelty gift card — the perfect present for your partner.</p>
-        <div class="card-footer-row">
-          <div class="price-block">
-            <div class="price">₹349</div>
-            <div class="price-label">Free shipping</div>
-          </div>
-          <button class="btn-buy" onclick="window.open('https://www.manocreations.com/love-permit-card','_blank')">Buy Now</button>
         </div>
       </div>
     </div>
