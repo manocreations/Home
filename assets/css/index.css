@@ -367,16 +367,8 @@ footer a:hover{color:var(--cobalt);}
 .footer-brand .brand-logo-img{height:30px}
 @media(max-width:700px){.brand-logo-img{height:30px}.footer-brand .brand-logo-img{height:26px}}
 
-
-/* Ask Anything — horizontal alignment */
-.ask-anything {
-    display: inline-block;
-    margin: 0;
-    font-weight: 700;
-    white-space: nowrap;
-}
-
-.ask-anything-row {
+/* ===== HERO BUTTONS ALIGNMENT ===== */
+.hero-tools {
     display: flex;
     align-items: center;
     flex-wrap: wrap;
@@ -384,13 +376,24 @@ footer a:hover{color:var(--cobalt);}
     margin-bottom: 12px;
 }
 
-/* Mobile responsive */
-@media (max-width: 768px) {
-    .ask-anything-row {
-        gap: 12px;
-    }
+.hero-tools .ask-anything {
+    display: inline-block;
+    margin: 0;
+    font-weight: 700;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
 
-    .ask-anything {
-        margin: 0;
-    }
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    min-width: 0;
+    max-width: 100%;
+}
+
+@media (max-width: 768px) {
+    .hero-tools { gap: 12px; }
+    .hero-buttons { gap: 10px; }
 }
