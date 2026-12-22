@@ -403,18 +403,19 @@ footer a:hover{color:var(--cobalt);}
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    padding: 0 12px;
+    padding: 8px 0;
     background: transparent;
     border: none;
     transition: transform 0.22s ease;
 }
 .love-permit-logo {
     display: block;
-    height: 48px;
-    width: auto;
+    width: 140px;
+    max-width: 100%;
+    height: auto;
     object-fit: contain;
 }
 .btn-love:hover { transform: translateY(-2px); }
 @media (max-width: 768px) {
-    .love-permit-logo { height: 40px; }
+    .love-permit-logo { width: 120px; }
 }
