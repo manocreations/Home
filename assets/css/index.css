@@ -366,3 +366,31 @@ footer a:hover{color:var(--cobalt);}
 .footer-brand strong{display:inline-flex;align-items:center}
 .footer-brand .brand-logo-img{height:30px}
 @media(max-width:700px){.brand-logo-img{height:30px}.footer-brand .brand-logo-img{height:26px}}
+
+
+/* Ask Anything — horizontal alignment */
+.ask-anything {
+    display: inline-block;
+    margin: 0;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.ask-anything-row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-bottom: 12px;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+    .ask-anything-row {
+        gap: 12px;
+    }
+
+    .ask-anything {
+        margin: 0;
+    }
+}
