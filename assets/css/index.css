@@ -403,10 +403,12 @@ footer a:hover{color:var(--cobalt);}
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    padding: 8px 0;
+    min-height: 54px;
+    padding: 12px 22px;
     background: transparent;
-    border: none;
-    transition: transform 0.22s ease;
+    border: 1.5px solid #e5252a;
+    border-radius: 100px;
+    transition: transform 0.22s ease, background 0.22s ease;
 }
 .love-permit-logo {
     display: block;
@@ -415,7 +417,15 @@ footer a:hover{color:var(--cobalt);}
     height: auto;
     object-fit: contain;
 }
-.btn-love:hover { transform: translateY(-2px); }
+.btn-love:hover {
+    transform: translateY(-2px);
+    background: rgba(229, 37, 42, 0.06);
+}
+.btn-love:focus-visible {
+    outline: 3px solid #e5252a;
+    outline-offset: 3px;
+}
 @media (max-width: 768px) {
     .love-permit-logo { width: 120px; }
+    .btn-love { padding: 12px 18px; }
 }
