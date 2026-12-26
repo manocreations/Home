@@ -19,7 +19,7 @@
 <link rel="shortcut icon" href="assets/img/favicon.ico">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <script src="assets/js/favicon.js"></script>
-</head>
+<link rel="stylesheet" href="assets/css/gallery.css"></head>
 <body>
 
   <!-- HERO -->
@@ -31,6 +31,17 @@
     <a href="#work" class="hero-btn">View My Work</a>
   </section>
 
+  <main class="gallery shell" id="work">
+    <div class="heading">
+      <div>
+        <div class="kicker"><span></span>Portfolio</div>
+        <h1>Selected work<span>.</span></h1>
+      </div>
+      <a class="manage btn primary" href="design-studio.html" hidden><i data-icon="upload"></i>Upload designs</a>
+    </div>
+    <div class="toolbar"><div class="filters" role="group" aria-label="Filter designs"></div></div>
+    <div class="pieces"></div>
+  </main>
   <!-- CLIENTS -->
   <section class="clients">
     <p class="eyebrow">Our Clients</p>
@@ -69,5 +80,5 @@
 
   <script src="assets/js/portfolio.js" defer></script>
 <script src="assets/js/site-navigation.js" defer></script>
-</body>
+<script defer src="assets/js/gallery-data.js"></script><script defer src="assets/js/gallery.js"></script></body>
 </html>

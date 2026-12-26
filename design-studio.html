@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Design studio | ManO CreationS</title>
+<link rel="icon" href="assets/img/favicon.svg">
+<link rel="stylesheet" href="assets/css/gallery.css">
+<script defer src="assets/js/gallery-data.js"></script>
+<script defer src="assets/js/gallery.js"></script>
+<script defer src="assets/js/design-studio.js"></script>
+</head>
+<body class="studio">
+<header class="studio-head"><div class="shell">
+  <a href="index.html" class="brand"><img src="assets/img/logo.png" alt="">ManO CreationS<span>.</span></a>
+  <div class="actions">
+    <button id="preview" class="btn plain"><i data-icon="eye"></i>Preview</button>
+    <button id="export" class="btn"><i data-icon="download"></i>Export gallery</button>
+  </div>
+</div></header>
+<main class="shell gallery" id="work">
+  <div class="heading">
+    <div>
+      <div class="kicker"><span></span> Portfolio studio</div>
+      <h1>My designs<span>.</span></h1>
+    </div>
+    <button id="upload" class="btn primary"><i data-icon="upload"></i>Upload designs</button>
+  </div>
+  <div class="toolbar">
+    <div class="filters" aria-label="Filter designs" role="group"></div>
+    <div class="switch" role="group" aria-label="View">
+      <button aria-label="Grid view" title="Grid view" aria-pressed="true" id="grid"><i data-icon="grid"></i></button>
+      <button aria-label="List view" title="List view" aria-pressed="false" id="list"><i data-icon="list"></i></button>
+    </div>
+  </div>
+  <p role="alert" id="issue" hidden></p>
+  <div class="pieces"></div>
+  <div class="status">
+    <div><i data-icon="drive"></i><span id="saved" role="status">Loading your gallery…</span></div>
+    <button id="restore"><i data-icon="folder"></i>Import gallery</button>
+    <button id="how">How to publish <i data-icon="arrow"></i></button>
+  </div>
+  <input hidden type="file" id="importFile" accept=".js">
+  <input hidden type="file" id="files" multiple accept="image/png,image/jpeg,image/webp,image/svg+xml">
+</main>
+<dialog id="editor" aria-labelledby="edit-heading">
+  <form id="editForm">
+    <div class="row">
+      <h2 id="edit-heading">Upload designs</h2>
+      <button type="button" class="icon" id="cancel" aria-label="Cancel"><i data-icon="x"></i></button>
+    </div>
+    <div id="queue"></div>
+    <div class="row foot">
+      <button type="button" id="remove" class="danger">Delete design</button>
+      <button type="button" id="more"><i data-icon="plus"></i>Add files</button>
+      <button class="btn primary" type="submit" id="commit">Save designs</button>
+    </div>
+  </form>
+</dialog>
+<dialog id="instructions" class="small" aria-labelledby="help-title">
+  <div class="row"><h2 id="help-title">Publish your gallery</h2><button class="icon" aria-label="Close" onclick="this.closest('dialog').close()"><i data-icon="x"></i></button></div>
+  <p>Drafts stay in this browser. Keep your original artwork and export a backup before clearing browser data.</p>
+  <ol>
+    <li>Check all your designs in <b>Preview</b>. Every item is included, even when a filter is active.</li>
+    <li>Choose <b>Export gallery</b>. Replace <code>assets/js/gallery-data.js</code> in your site folder with the downloaded file. Keep the exact filename.</li>
+    <li>Open <b>portfolio.html</b> to check the result. Upload the updated site to your host. For later changes, update just the gallery file.</li>
+  </ol>
+  <p>Use <b>Import gallery</b> to continue from a previous export on another device.</p>
+</dialog>
+</body>
+</html>
