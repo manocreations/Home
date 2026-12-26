@@ -33,6 +33,20 @@
   modal.innerHTML = '<button class="icon dismiss" aria-label="Close preview"><i data-icon="x"></i></button><div class="stage"><img alt=""></div><div class="caption"><div><b></b><span></span></div><div class="actions"><button class="icon prev" aria-label="Previous design"><i data-icon="back"></i></button><span class="count"></span><button class="icon next" aria-label="Next design"><i data-icon="next"></i></button></div></div>';
   document.body.append(modal);
   icons(modal);
+
+  // Disable right-click on gallery images
+  document.addEventListener('contextmenu', function(e) {
+    if (e.target.closest('.art, .stage')) {
+      e.preventDefault();
+    }
+  });
+
+  // Disable image dragging
+  document.addEventListener('dragstart', function(e) {
+    if (e.target.closest('.art, .stage')) {
+      e.preventDefault();
+    }
+  });
   function show(index) {
     current = (index + selected.length) % selected.length;
     const item = selected[current];
