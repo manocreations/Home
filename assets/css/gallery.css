@@ -51,6 +51,21 @@
 .art,.gallery .drop {aspect-ratio:1.38;display:grid;place-items:center;position:relative;overflow:hidden;border-radius:17px;box-shadow:inset 0 0 0 1px #1718270a}
 .art img,.sample img,.stage img {position:absolute;width:92%;height:90%;object-fit:contain;transition:transform .25s}
 .mark img {width:64%;height:60%}
+
+.art img,
+.stage img {
+  pointer-events: none;
+  -webkit-user-drag: none;
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.art,
+.stage {
+  -webkit-touch-callout: none;
+  user-select: none;
+}
 .open:hover img {transform:scale(1.045)}
 .art i {position:absolute;right:14px;top:14px;background:white;border-radius:50%;padding:9px;width:36px;height:36px;opacity:0;transition:opacity .2s}
 .open:hover i,.open:focus-visible i {opacity:1}
