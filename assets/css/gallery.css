@@ -101,7 +101,8 @@ body:has(dialog[open]) {overflow:hidden}
 .small ol {padding-left:20px}
 .small li {margin-bottom:12px}
 .small code {overflow-wrap:anywhere}
-.viewer {width:min(1020px,95vw)}
+/* Restore dialog centering after the portfolio page's global margin reset. */
+dialog.viewer {position:fixed;inset:0;margin:auto;width:min(1020px,95vw)}
 .viewer .stage {height:68dvh;display:grid;place-items:center;position:relative}
 .viewer .dismiss {position:absolute;z-index:1;right:14px;top:14px;background:white;border-radius:50%;box-shadow:0 2px 12px #0001}
 .viewer .caption {padding:16px 22px}
